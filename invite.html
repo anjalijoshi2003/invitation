@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teachers' Day Invitation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Playfair+Display:wght@700;900&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .font-dancing {
+            font-family: 'Dancing Script', cursive;
+        }
+        .font-playfair {
+            font-family: 'Playfair Display', serif;
+        }
+        .card-container {
+            /* Updated to match the blue from the logo */
+            background: linear-gradient(135deg, #0d47a1, #002171);
+            min-height: 100vh;
+        }
+        .poster {
+            /* Updated border and shadow to a neutral white */
+            border: 2px solid #ffffff;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(255, 255, 255, 0.2);
+            animation: fadeIn 2s ease-in-out;
+            position: relative;
+            overflow: hidden;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .corner-decoration {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            opacity: 0.8;
+        }
+        .top-left {
+            top: -20px;
+            left: -20px;
+            transform: rotate(0deg);
+        }
+        .bottom-right {
+            bottom: -20px;
+            right: -20px;
+            transform: rotate(180deg);
+        }
+        .light-beam {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 2px;
+            height: 100%;
+             /* Updated light beam to white */
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0) 80%);
+            transform: translateX(-50%) skewX(-15deg);
+            animation: sweep 5s infinite linear;
+        }
+        @keyframes sweep {
+            0% { left: -10%; }
+            100% { left: 110%; }
+        }
+    </style>
+</head>
+<body class="bg-gray-900">
+    <div class="card-container flex items-center justify-center p-4 sm:p-6 md:p-8">
+        <div class="poster bg-blue-900/40 text-white max-w-2xl w-full mx-auto rounded-2xl p-8 sm:p-12 text-center relative">
+            
+            <!-- Logo Added -->
+            <img src="https://programmerspoint.in/wp-content/uploads/2024/11/programmers-logo-1280x232.png" alt="Programmers Point Logo" class="mx-auto mb-8 h-16 sm:h-20" onerror="this.onerror=null;this.src='https://placehold.co/300x70/0d47a1/ffffff?text=Programmers+Point';">
+
+            <!-- Decorative Elements -->
+            <div class="light-beam"></div>
+            <svg class="corner-decoration top-left" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 0 C77.6 0 100 22.4 100 50 L100 0 Z" fill="url(#grad1)"/>
+                <path d="M0 50 C0 22.4 22.4 0 50 0 L0 0 Z" fill="url(#grad1)"/>
+                <defs>
+                    <!-- Updated gradient to red to match the logo -->
+                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#b91c1c;stop-opacity:0.7" />
+                        <stop offset="100%" style="stop-color:#b91c1c;stop-opacity:0" />
+                    </linearGradient>
+                </defs>
+            </svg>
+             <svg class="corner-decoration bottom-right" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 0 C77.6 0 100 22.4 100 50 L100 0 Z" fill="url(#grad1)"/>
+                <path d="M0 50 C0 22.4 22.4 0 50 0 L0 0 Z" fill="url(#grad1)"/>
+            </svg>
+
+
+            <header class="mb-6">
+                <h2 class="text-2xl sm:text-3xl text-gray-200 font-playfair tracking-wider">You are cordially invited to celebrate</h2>
+                <h1 class="font-dancing text-6xl sm:text-7xl md:text-8xl text-white my-4" style="text-shadow: 2px 2px 8px rgba(255,255,255,0.3);">Teachers' Day</h1>
+                <p class="text-lg sm:text-xl text-gray-200 font-playfair">Honoring the architects of our future</p>
+            </header>
+            
+            <main class="my-10">
+                <p class="text-base sm:text-lg max-w-md mx-auto text-gray-100">
+                    To the guiding lights who inspire, challenge, and nurture us. We would be honored by your presence as we celebrate your invaluable contribution and dedication.
+                </p>
+                
+                <div class="mt-8 border-t-2 border-b-2 border-solid border-red-600 py-6 px-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-gray-100">
+                        <div>
+                            <h3 class="font-bold text-lg text-white">Date</h3>
+                            <p class="text-md">Friday, 5th Sept 2025</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-white">Time</h3>
+                            <p class="text-md">10:00 AM Onwards</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-white">Venue</h3>
+                            <p class="text-md">Programmers Point</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="mt-8">
+                <p class="text-md sm:text-lg text-gray-200">
+                    Join us for a day of appreciation, performances, and heartfelt gratitude.
+                </p>
+                 <p class="text-sm text-white/80 mt-6 italic">
+                    "Earning Trust In Education"
+                 </p>
+                 <p class="text-sm text-white/80 mt-2">
+                    The Team at Programmers Point
+                </p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
